@@ -25,6 +25,13 @@ Process 1:SETTING UP THE NECESSARY TOOLS FOR THE COURSE
  
 ![image](https://github.com/Vik1003/Go_lang_One_Credit/assets/124550704/63b2e340-a017-4d93-aa52-a42c7d0de5b2)
 
+     5)Getting Started with GoLang(Hello World !)
+
+      Link:https://go.dev/doc/tutorial/getting-started
+
+![image](https://github.com/Vik1003/Go_lang_One_Credit/assets/124550704/bb85a68b-fa11-4dd0-851e-9f822406f430)
+
+
 
 
 
