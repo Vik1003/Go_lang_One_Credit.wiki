@@ -48,6 +48,10 @@ Intro: THIS IS A FULL DOCUMENTATION ON MY ONE CREDIT (MicroServices With Go).
   
 ![image](https://github.com/Vik1003/Go_lang_One_Credit/assets/124550704/37ea6594-300f-42b4-8dd1-28dc6d6d0a1a)
 
+    10)Creating A Docker Image and running it
+  
+![image](https://github.com/Vik1003/Go_lang_One_Credit/assets/124550704/350678f2-4582-4a28-bdbb-7e81c63c1009)
+
 
 
       
