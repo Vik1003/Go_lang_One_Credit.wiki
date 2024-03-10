@@ -35,6 +35,10 @@ Process 1:SETTING UP THE NECESSARY TOOLS FOR THE COURSE
      
 ![image](https://github.com/Vik1003/Go_lang_One_Credit/assets/124550704/c2a60966-bd69-47ad-ac56-df4b60f56a96)
 
+     7)Create a Go module-[https://go.dev/doc/tutorial/create-module]
+
+      
+
    
 
 
