@@ -55,6 +55,12 @@ Intro: THIS IS A FULL DOCUMENTATION ON MY ONE CREDIT (MicroServices With Go).
    11)Reducing DOCKER IMAGE SIZE
 ![image](https://github.com/Vik1003/Go_lang_One_Credit/assets/124550704/11579256-5575-4fb6-b086-9de716fa3cff)
 
+   12) Docker Push to Docker Image
+![image](https://github.com/Vik1003/Go_lang_One_Credit/assets/124550704/09bd2f68-fce8-4765-acde-6d60471904be)
+
+![image](https://github.com/Vik1003/Go_lang_One_Credit/assets/124550704/3c571adb-e592-4b03-a4ad-6a3cbb6269de)
+
+
 
       
 
