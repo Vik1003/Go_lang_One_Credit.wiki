@@ -14,14 +14,15 @@ Process 1:SETTING UP THE NECESSARY TOOLS FOR THE COURSE
      
 ![image](https://github.com/Vik1003/Go_lang_One_Credit/assets/124550704/58c60e7e-6145-42f0-86b4-e4c1924fee95)
          
-      3)INSTALLTION OF DOCKER
+       3)INSTALLTION OF DOCKER
  
 ![image](https://github.com/Vik1003/Go_lang_One_Credit/assets/124550704/30da0e72-e96c-4b64-bd84-642215e8aaa2)
       
    
 ![image](https://github.com/Vik1003/Go_lang_One_Credit/assets/124550704/a3011601-c791-4a50-8965-8b7399f4aa13)
   
-   4)SETUP VSCODE AND INSTALL "GO FOR VSCODE " EXTENSION  
+     4)SETUP VSCODE AND INSTALL "GO FOR VSCODE " EXTENSION 
+ 
 ![image](https://github.com/Vik1003/Go_lang_One_Credit/assets/124550704/63b2e340-a017-4d93-aa52-a42c7d0de5b2)
 
 
