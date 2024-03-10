@@ -31,11 +31,11 @@ Process 1:SETTING UP THE NECESSARY TOOLS FOR THE COURSE
 
 ![image](https://github.com/Vik1003/Go_lang_One_Credit/assets/124550704/bb85a68b-fa11-4dd0-851e-9f822406f430)
 
-     6)Call code in an external package
+     6)Using an external package as a function
      
 ![image](https://github.com/Vik1003/Go_lang_One_Credit/assets/124550704/c2a60966-bd69-47ad-ac56-df4b60f56a96)
 
-    7)
+   
 
 
 
