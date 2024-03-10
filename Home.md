@@ -41,6 +41,8 @@ Intro: THIS IS A FULL DOCUMENTATION ON MY ONE CREDIT (MicroServices With Go).
 
     8)Create a simple HTTP Web Server
 ![image](https://github.com/Vik1003/Go_lang_One_Credit/assets/124550704/401cfba7-846f-4a7c-9b2b-810910648f79)
+![image](https://github.com/Vik1003/Go_lang_One_Credit/assets/124550704/35087f54-e9be-4a91-b300-8be0ba929fc9)
+
     
     9)GET Operation using Postman
   
