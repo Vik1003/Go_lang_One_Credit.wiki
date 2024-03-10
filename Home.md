@@ -4,7 +4,6 @@ Date:10/03/2024
 
 Intro: THIS IS A FULL DOCUMENTATION ON MY ONE CREDIT (MicroServices With Go).
 
-Process 1:SETTING UP THE NECESSARY TOOLS FOR THE COURSE
 
          1)INSTALLATION OF GO
              
@@ -39,6 +38,14 @@ Process 1:SETTING UP THE NECESSARY TOOLS FOR THE COURSE
 
    
 ![image](https://github.com/Vik1003/Go_lang_One_Credit/assets/124550704/ff9d1552-25af-434a-833c-64d432f7f63b)
+
+    8)Create a simple HTTP Web Server
+![image](https://github.com/Vik1003/Go_lang_One_Credit/assets/124550704/401cfba7-846f-4a7c-9b2b-810910648f79)
+    
+    9)GET Operation using Postman
+  
+![image](https://github.com/Vik1003/Go_lang_One_Credit/assets/124550704/37ea6594-300f-42b4-8dd1-28dc6d6d0a1a)
+
 
 
       
