@@ -52,6 +52,8 @@ Intro: THIS IS A FULL DOCUMENTATION ON MY ONE CREDIT (MicroServices With Go).
   
 ![image](https://github.com/Vik1003/Go_lang_One_Credit/assets/124550704/350678f2-4582-4a28-bdbb-7e81c63c1009)
 
+   11)Reducing DOCKER IMAGE SIZE
+![image](https://github.com/Vik1003/Go_lang_One_Credit/assets/124550704/11579256-5575-4fb6-b086-9de716fa3cff)
 
 
       
